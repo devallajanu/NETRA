@@ -5,22 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NETRA</title>
     <link rel="stylesheet" href="style.css">
-    
-</head>
-
+    </head>
 <body>
     <header class="TOPBAR">
 <div class="Brand">
     <div class="brand-logo">
-        N
-    </div>
-
-    <div>
+        N</div>
+        <div>
       <h1 class="brand-name">NETRA</h1>
       <p class="brand-tagline">ROBOT MISSION CONTROL</p>
     </div>
 </div>
-
 <nav class="nav-links">
     <a href="#DashBoard">Dashboard</a>
     <a href="#Fleet">Fleet</a>
@@ -34,13 +29,52 @@
    <strong  id="clock">--:--:--</strong>
    <button id="Dispatch-open">+ Dispatch Mission</button>
 </div>
-
-
-
-    </header><br>
+</header><br>
+<main class="page">
+  <section class="kpi-grid">
+    <article class="kpi-card">
+        <span> ROVERS ONLINE </span>
+        <h2 id="online-count">0/0</h2>
+        <p>Active Rover Units</p>
+    </article>
+    <article class="kpi-card">
+        <span> AVERAGE BATTERY LIFE </span>
+        <h2 id="average-battery">00%</h2>
+        <p>Fleet Battery LeveL</p>
+    </article>
+     <article class="kpi-card">
+        <span>OPEN ALERTS</span>
+        <h2 id="alert-count">0</h2>
+        <p>Requires Attention</p>
+    </article>
+    <article class="kpi-card">
+        <span>DISTANCE TRAVELED TODAY</span>
+        <h2 id="distance">0 km</h2>
+        <p>Total Simulated Distance</p>
+    </article>
+  
     
+    
+    
+  </section>
+  <section id="dashboard" class="dashboard">
+    <div>
+        <h2>Fleet Overview</h2>
+        <p>Monitor all campus rovers Activitys.</p>
 
+    </div>
+   
+  
+  
+  </section>
+  <span class="live-tag">● LIVE MONITORING</span>
+  </section>
+   
+</main>
 
+<footer class="footer">
+&copy; 2026 NETRA All Rights REserVED
+</footer>
     <script src="script.js"></script>
 </body>
 </html>
