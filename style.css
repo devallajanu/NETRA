@@ -131,7 +131,7 @@ footer:hover{
 }
 .page{
     padding: 40px 5%;
-    height: 1000px;
+    height: 1100px;
 }
 .page h2{
     margin-bottom: 10px;
@@ -323,7 +323,12 @@ font-size: larger;
 fleet-table {
     width: 100%;
     border-collapse: collapse;
-    min-width: 600px; 
+    min-width: 600px;
+    width: 100%;
+  
+  table-layout: fixed; 
+  margin-top: 16px; 
+  
 }
 th, td {
     
@@ -341,4 +346,40 @@ th{
     font-weight: bold;
     border: 1px solid #000000;
     border-radius: 5px;
+}
+/* Shared grid layout for both header and data rows */
+.table-header,
+.table-row {
+  display: grid;
+  grid-template-columns: 100px 1.5fr 1fr 1.2fr 1.2fr 1fr;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+}
+
+/* Ensure header buttons fill their grid cells evenly */
+.table-header button,
+.table-header th {
+  width: 100%;
+  text-align: left;
+  padding: 10px 12px;
+}
+
+/* Align text consistently in data cells */
+.table-row td,
+.table-row span {
+  text-align: left;
+}main,
+.fleet-container {
+  padding-bottom: 80px; /* Prevents the fixed footer from covering R-09 and R-10 */
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+th, td {
+  text-align: left;
+  padding: 12px;
 }
