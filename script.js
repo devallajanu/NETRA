@@ -36,8 +36,8 @@ function updateDashboard(){
 const online =rovers.filter(rover => rover.status === "Online").length;
 const onlineCount = document.getElementById("online-count");
 onlineCount.textContent = online + "/" + rovers.length;
-}
-updateDashboard();
+
+
 //====================
 //change total Battery
 //====================
@@ -65,3 +65,32 @@ alertCountElement.textContent = AlertCount;
 const distanceCovered = document.getElementById("distance");
 const totalDistance = rovers.reduce((sum, rover) => sum + (rover.distance || 0), 0);
 distanceCovered.textContent = totalDistance + " km";
+}
+updateDashboard();
+//====================
+//create Selected Rover
+//====================
+let selectedRover = rovers[0];
+
+//====================
+//Render Fleet Data
+//====================
+function renderFleet(rovers) {
+    const fleetBody = document.getElementById("fleet-body");
+    fleetBody.innerHTML = "";
+
+    for (let rover of rovers) {
+        const row = document.createElement("tr");
+        row.innerHTML = `
+            <td>${rover.id}</td>
+            <td>${rover.zone}</td>
+            <td>${rover.status}</td>
+            <td>${rover.battery}%</td>
+            <td>${rover.temperature}</td>
+            <td>${rover.distance} km</td>
+        `;
+        fleetBody.appendChild(row);
+    }
+
+}
+renderFleet(rovers)
